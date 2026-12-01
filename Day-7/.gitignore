@@ -1,0 +1,9 @@
+.venv/
+agenticai/
+.env
+credentials.json
+__pycache__/
+*.pyc
+data/
+
+*.db
